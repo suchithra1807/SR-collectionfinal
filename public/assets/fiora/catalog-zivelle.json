@@ -1,0 +1,257 @@
+{
+  "collection": "SR ZIVELLE",
+  "materials": [
+    {
+      "id": "viscose",
+      "label": "Viscose",
+      "designs": [
+        {
+          "id": "zivelle-viscose-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "zivelle-viscose-d01-p01",
+              "name": "Blue Polka Dot Top",
+              "image": "products/zivelle-viscose-d01-p01.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d01-p02",
+              "name": "Blue Floral Top",
+              "image": "products/zivelle-viscose-d01-p02.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d01-p03",
+              "name": "Green Print Top",
+              "image": "products/zivelle-viscose-d01-p03.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d01-p04",
+              "name": "Blue Floral Puff Top",
+              "image": "products/zivelle-viscose-d01-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "zivelle-viscose-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "zivelle-viscose-d02-p01",
+              "name": "Blue Polka Dot Wrap Top",
+              "image": "products/zivelle-viscose-d02-p01.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d02-p02",
+              "name": "Blue Floral Tie Top",
+              "image": "products/zivelle-viscose-d02-p02.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d02-p03",
+              "name": "Green Print Tie Top",
+              "image": "products/zivelle-viscose-d02-p03.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d02-p04",
+              "name": "Pink Floral Puff Top",
+              "image": "products/zivelle-viscose-d02-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "zivelle-viscose-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "zivelle-viscose-d03-p01",
+              "name": "Blue Polka Dot Smocked Top",
+              "image": "products/zivelle-viscose-d03-p01.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d03-p02",
+              "name": "Navy Polka Dot Top",
+              "image": "products/zivelle-viscose-d03-p02.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d03-p03",
+              "name": "Pink Floral Smocked Top",
+              "image": "products/zivelle-viscose-d03-p03.jpg"
+            },
+            {
+              "id": "zivelle-viscose-d03-p04",
+              "name": "Green Floral Smocked Top",
+              "image": "products/zivelle-viscose-d03-p04.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satin",
+      "label": "Satin",
+      "designs": [
+        {
+          "id": "zivelle-satin-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "zivelle-satin-d01-p01",
+              "name": "Red Floral Cowl Top",
+              "image": "products/zivelle-satin-d01-p01.jpg"
+            },
+            {
+              "id": "zivelle-satin-d01-p02",
+              "name": "Black Floral Cowl Top",
+              "image": "products/zivelle-satin-d01-p02.jpg"
+            },
+            {
+              "id": "zivelle-satin-d01-p03",
+              "name": "Olive Floral Cowl Top",
+              "image": "products/zivelle-satin-d01-p03.jpg"
+            },
+            {
+              "id": "zivelle-satin-d01-p04",
+              "name": "Pink Floral Cowl Top",
+              "image": "products/zivelle-satin-d01-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "zivelle-satin-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "zivelle-satin-d02-p01",
+              "name": "Red Floral Wrap Top",
+              "image": "products/zivelle-satin-d02-p01.jpg"
+            },
+            {
+              "id": "zivelle-satin-d02-p02",
+              "name": "Cream Floral Wrap Top",
+              "image": "products/zivelle-satin-d02-p02.jpg"
+            },
+            {
+              "id": "zivelle-satin-d02-p03",
+              "name": "Black Floral Wrap Top",
+              "image": "products/zivelle-satin-d02-p03.jpg"
+            },
+            {
+              "id": "zivelle-satin-d02-p04",
+              "name": "Sunflower Wrap Top",
+              "image": "products/zivelle-satin-d02-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "zivelle-satin-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "zivelle-satin-d03-p01",
+              "name": "Red Floral Shirt Top",
+              "image": "products/zivelle-satin-d03-p01.jpg"
+            },
+            {
+              "id": "zivelle-satin-d03-p02",
+              "name": "Mustard Floral Shirt Top",
+              "image": "products/zivelle-satin-d03-p02.jpg"
+            },
+            {
+              "id": "zivelle-satin-d03-p03",
+              "name": "Cream Floral Shirt Top",
+              "image": "products/zivelle-satin-d03-p03.jpg"
+            },
+            {
+              "id": "zivelle-satin-d03-p04",
+              "name": "Dark Floral Shirt Top",
+              "image": "products/zivelle-satin-d03-p04.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crepe",
+      "label": "Crepe",
+      "designs": [
+        {
+          "id": "zivelle-crepe-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "zivelle-crepe-d01-p01",
+              "name": "Maroon Check Shirred Top",
+              "image": "products/zivelle-crepe-d01-p01.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d01-p02",
+              "name": "Red Scallop Shirred Top",
+              "image": "products/zivelle-crepe-d01-p02.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d01-p03",
+              "name": "Grey Print Shirred Top",
+              "image": "products/zivelle-crepe-d01-p03.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d01-p04",
+              "name": "Blue Floral Shirred Top",
+              "image": "products/zivelle-crepe-d01-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "zivelle-crepe-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "zivelle-crepe-d02-p01",
+              "name": "Blue Floral Square Neck Top",
+              "image": "products/zivelle-crepe-d02-p01.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d02-p02",
+              "name": "Red Scallop Square Neck Top",
+              "image": "products/zivelle-crepe-d02-p02.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d02-p03",
+              "name": "Brown Diamond Asymmetric Top",
+              "image": "products/zivelle-crepe-d02-p03.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d02-p04",
+              "name": "Grey Print Peplum Top",
+              "image": "products/zivelle-crepe-d02-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "zivelle-crepe-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "zivelle-crepe-d03-p01",
+              "name": "Maroon Star Diamond Top",
+              "image": "products/zivelle-crepe-d03-v2-p01.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d03-p02",
+              "name": "Grey Leaf Print Top",
+              "image": "products/zivelle-crepe-d03-v2-p02.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d03-p03",
+              "name": "Red Navy Scallop Top",
+              "image": "products/zivelle-crepe-d03-v2-p03.jpg"
+            },
+            {
+              "id": "zivelle-crepe-d03-p04",
+              "name": "Blue Floral Top",
+              "image": "products/zivelle-crepe-d03-v2-p04.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

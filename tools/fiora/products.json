@@ -1,0 +1,221 @@
+{
+  "_note": "SR FIORA products. Each design lists four products (one photograph each). file is relative to the source folder given to build_catalog.py. Viscose, satin and crepe each have three designs of four products.",
+  "materials": [
+    {
+      "id": "viscose",
+      "label": "Viscose",
+      "designs": [
+        {
+          "id": "viscose-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "name": "Christmas Village Frock",
+              "file": "viscose design 1/Classic Fit Christmas Village Frock.png"
+            },
+            {
+              "name": "Navy Astral Frock",
+              "file": "viscose design 1/Navy Floral Astral Frock Display.png"
+            },
+            {
+              "name": "Pastel Tree-Print Frock",
+              "file": "viscose design 1/Pastel Tree-Print Classic Frock Display.png"
+            },
+            {
+              "name": "Teal Starry Swirl Frock",
+              "file": "viscose design 1/Swirling Starry Teal Fit-and-Flare Frock.png"
+            }
+          ]
+        },
+        {
+          "id": "viscose-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "name": "Navy Starry Collar Frock",
+              "file": "design no.2 SRF iora/file_0000000011dc8208ab54512e2b384a2e.png"
+            },
+            {
+              "name": "Pastel Tree-Print Collar Frock",
+              "file": "design no.2 SRF iora/file_000000001ba88208803e5a001f062132.png"
+            },
+            {
+              "name": "Christmas Village Collar Frock",
+              "file": "design no.2 SRF iora/file_0000000026f882088a07608b22f22408.png"
+            },
+            {
+              "name": "Green Waves Collar Frock",
+              "file": "design no.2 SRF iora/file_000000003ef08208927273f9ea5469c0.png"
+            }
+          ]
+        },
+        {
+          "id": "viscose-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "name": "Green Waves Babydoll Frock",
+              "file": "design no.3 SR fiora/file_000000002340820882e818e419eda1b5.png"
+            },
+            {
+              "name": "Pastel Tree-Print Babydoll Frock",
+              "file": "design no.3 SR fiora/file_000000003d008211823a78505d1b06b2.png"
+            },
+            {
+              "name": "Christmas Village Babydoll Frock",
+              "file": "design no.3 SR fiora/file_0000000093c8820897984fc9f677076d.png"
+            },
+            {
+              "name": "Navy Starry Babydoll Frock",
+              "file": "design no.3 SR fiora/file_0000000095e882118675357f1ad4f67a.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satin",
+      "label": "Satin",
+      "designs": [
+        {
+          "id": "satin-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "name": "Red Rose Bow Frock",
+              "file": "satin_design_01/satin design 01/file_000000006ad082119986b70f47d02e73.png"
+            },
+            {
+              "name": "Green Rose Bow Frock",
+              "file": "satin_design_01/satin design 01/file_000000008548821187812456827f4c0d.png"
+            },
+            {
+              "name": "Coral Rose Frock",
+              "file": "satin_design_01/satin design 01/file_00000000b4d08211a5e5eee0ce329372.png"
+            },
+            {
+              "name": "Black Floral Frock",
+              "file": "satin_design_01/satin design 01/file_00000000d76c8211b1c6668fbaae6fea.png"
+            }
+          ]
+        },
+        {
+          "id": "satin-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "name": "Red Floral Balloon Sleeve Frock",
+              "file": "satin_design_02/satin design 02/file_0000000076488208a7d30e378db9991a.png"
+            },
+            {
+              "name": "Black Floral Balloon Sleeve Frock",
+              "file": "satin_design_02/satin design 02/file_00000000af5c8208b776f142c317e447.png"
+            },
+            {
+              "name": "Rose Balloon Sleeve Frock",
+              "file": "satin_design_02/satin design 02/file_00000000b76c8208b67ef54e9bae1b1e.png"
+            },
+            {
+              "name": "Blue Toile Balloon Sleeve Frock",
+              "file": "satin_design_02/satin design 02/file_00000000c5648208abc0d96815207bfd.png"
+            }
+          ]
+        },
+        {
+          "id": "satin-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "name": "Pink Rose Frock",
+              "file": "satin_design_03/satin design 03/file_000000001e6c821185006005b00e37c8.png"
+            },
+            {
+              "name": "Black Floral Frock",
+              "file": "satin_design_03/satin design 03/file_000000003db88211a5282367d27d3f68.png"
+            },
+            {
+              "name": "Magenta Floral Frock",
+              "file": "satin_design_03/satin design 03/file_00000000c2a8821190094daecc20b9d7.png"
+            },
+            {
+              "name": "Blue Toile Frock",
+              "file": "satin_design_03/satin design 03/file_00000000eac482088d4669b8de0be2bc.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crepe",
+      "label": "Crepe",
+      "designs": [
+        {
+          "id": "crepe-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "name": "Black Swirl Frock",
+              "file": "crepe_design_01/crepe design 01/file_00000000a46c8208b0757cbb78ff69f7.png"
+            },
+            {
+              "name": "Navy Floral Frock",
+              "file": "crepe_design_01/crepe design 01/file_00000000a8608208904f45510cb7b031.png"
+            },
+            {
+              "name": "Sage Check Frock",
+              "file": "crepe_design_01/crepe design 01/file_00000000ad388208b8a5e05dc4620e3a.png"
+            },
+            {
+              "name": "Gold Floral Frock",
+              "file": "crepe_design_01/crepe design 01/file_00000000e1648211879e55637a73e6dd.png"
+            }
+          ]
+        },
+        {
+          "id": "crepe-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "name": "Black Swirl Frock",
+              "file": "crepe_design_02/crepe design 02/file_00000000c7088208b8afd8d4ebfc9f26.png"
+            },
+            {
+              "name": "Navy Floral Frock",
+              "file": "crepe_design_02/crepe design 02/file_00000000d6c88211a07b77f50d2cda0f.png"
+            },
+            {
+              "name": "Gold Floral Frock",
+              "file": "crepe_design_02/crepe design 02/file_00000000e1648211879e55637a73e6dd.png"
+            },
+            {
+              "name": "Sage Check Frock",
+              "file": "crepe_design_02/crepe design 02/file_00000000f9448208955f03c9aba02b12.png"
+            }
+          ]
+        },
+        {
+          "id": "crepe-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "name": "Black Concentric Frock",
+              "file": "crepe_design_03/crepe design 03/file_0000000023c88208a04df01c9dc073f8.png"
+            },
+            {
+              "name": "Black Swirl Frock",
+              "file": "crepe_design_03/crepe design 03/file_0000000093108211beeaaecc3a5407c9.png"
+            },
+            {
+              "name": "Gold Floral Frock",
+              "file": "crepe_design_03/crepe design 03/file_00000000b48c8211a37146e31ed3945b.png"
+            },
+            {
+              "name": "Navy Floral Frock",
+              "file": "crepe_design_03/crepe design 03/file_00000000c87882119b25e97a287a42c4.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

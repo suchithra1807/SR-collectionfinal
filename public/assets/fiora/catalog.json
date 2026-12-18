@@ -1,0 +1,329 @@
+{
+  "collection": "SR FIORA",
+  "materials": [
+    {
+      "id": "viscose",
+      "label": "Viscose",
+      "designs": [
+        {
+          "id": "viscose-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "viscose-d01-p01",
+              "name": "Christmas Village Frock",
+              "image": "products/viscose-d01-p01.jpg",
+              "width": 1300,
+              "height": 1210
+            },
+            {
+              "id": "viscose-d01-p02",
+              "name": "Navy Astral Frock",
+              "image": "products/viscose-d01-p02.jpg",
+              "width": 1300,
+              "height": 1210
+            },
+            {
+              "id": "viscose-d01-p03",
+              "name": "Pastel Tree-Print Frock",
+              "image": "products/viscose-d01-p03.jpg",
+              "width": 1300,
+              "height": 1210
+            },
+            {
+              "id": "viscose-d01-p04",
+              "name": "Teal Starry Swirl Frock",
+              "image": "products/viscose-d01-p04.jpg",
+              "width": 1227,
+              "height": 1281
+            }
+          ]
+        },
+        {
+          "id": "viscose-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "viscose-d02-p01",
+              "name": "Navy Starry Collar Frock",
+              "image": "products/viscose-d02-p01.jpg",
+              "width": 1328,
+              "height": 1184
+            },
+            {
+              "id": "viscose-d02-p02",
+              "name": "Pastel Tree-Print Collar Frock",
+              "image": "products/viscose-d02-p02.jpg",
+              "width": 1328,
+              "height": 1184
+            },
+            {
+              "id": "viscose-d02-p03",
+              "name": "Christmas Village Collar Frock",
+              "image": "products/viscose-d02-p03.jpg",
+              "width": 1328,
+              "height": 1184
+            },
+            {
+              "id": "viscose-d02-p04",
+              "name": "Green Waves Collar Frock",
+              "image": "products/viscose-d02-p04.jpg",
+              "width": 1328,
+              "height": 1184
+            }
+          ]
+        },
+        {
+          "id": "viscose-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "viscose-d03-p01",
+              "name": "Green Waves Babydoll Frock",
+              "image": "products/viscose-d03-p01.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "viscose-d03-p02",
+              "name": "Pastel Tree-Print Babydoll Frock",
+              "image": "products/viscose-d03-p02.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "viscose-d03-p03",
+              "name": "Christmas Village Babydoll Frock",
+              "image": "products/viscose-d03-p03.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "viscose-d03-p04",
+              "name": "Navy Starry Babydoll Frock",
+              "image": "products/viscose-d03-p04.jpg",
+              "width": 1212,
+              "height": 1297
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satin",
+      "label": "Satin",
+      "designs": [
+        {
+          "id": "satin-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "satin-d01-p01",
+              "name": "Red Rose Bow Frock",
+              "image": "products/satin-d01-p01.jpg",
+              "width": 990,
+              "height": 1059
+            },
+            {
+              "id": "satin-d01-p02",
+              "name": "Green Rose Bow Frock",
+              "image": "products/satin-d01-p02.jpg",
+              "width": 990,
+              "height": 1059
+            },
+            {
+              "id": "satin-d01-p03",
+              "name": "Coral Rose Frock",
+              "image": "products/satin-d01-p03.jpg",
+              "width": 990,
+              "height": 1059
+            },
+            {
+              "id": "satin-d01-p04",
+              "name": "Black Floral Frock",
+              "image": "products/satin-d01-p04.jpg",
+              "width": 990,
+              "height": 1059
+            }
+          ]
+        },
+        {
+          "id": "satin-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "satin-d02-p01",
+              "name": "Red Floral Balloon Sleeve Frock",
+              "image": "products/satin-d02-p01.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "satin-d02-p02",
+              "name": "Black Floral Balloon Sleeve Frock",
+              "image": "products/satin-d02-p02.jpg",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "id": "satin-d02-p03",
+              "name": "Rose Balloon Sleeve Frock",
+              "image": "products/satin-d02-p03.jpg",
+              "width": 1254,
+              "height": 1254
+            },
+            {
+              "id": "satin-d02-p04",
+              "name": "Blue Toile Balloon Sleeve Frock",
+              "image": "products/satin-d02-p04.jpg",
+              "width": 1254,
+              "height": 1254
+            }
+          ]
+        },
+        {
+          "id": "satin-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "satin-d03-p01",
+              "name": "Pink Rose Frock",
+              "image": "products/satin-d03-p01.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "satin-d03-p02",
+              "name": "Black Floral Frock",
+              "image": "products/satin-d03-p02.jpg",
+              "width": 1213,
+              "height": 1297
+            },
+            {
+              "id": "satin-d03-p03",
+              "name": "Magenta Floral Frock",
+              "image": "products/satin-d03-p03.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "satin-d03-p04",
+              "name": "Blue Toile Frock",
+              "image": "products/satin-d03-p04.jpg",
+              "width": 1212,
+              "height": 1297
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crepe",
+      "label": "Crepe",
+      "designs": [
+        {
+          "id": "crepe-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "crepe-d01-p01",
+              "name": "Black Swirl Frock",
+              "image": "products/crepe-d01-p01.jpg",
+              "width": 1213,
+              "height": 1297
+            },
+            {
+              "id": "crepe-d01-p02",
+              "name": "Navy Floral Frock",
+              "image": "products/crepe-d01-p02.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "crepe-d01-p03",
+              "name": "Sage Check Frock",
+              "image": "products/crepe-d01-p03.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "crepe-d01-p04",
+              "name": "Gold Floral Frock",
+              "image": "products/crepe-d01-p04.jpg",
+              "width": 1206,
+              "height": 1304
+            }
+          ]
+        },
+        {
+          "id": "crepe-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "crepe-d02-p01",
+              "name": "Black Swirl Frock",
+              "image": "products/crepe-d02-p01.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "crepe-d02-p02",
+              "name": "Navy Floral Frock",
+              "image": "products/crepe-d02-p02.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "crepe-d02-p03",
+              "name": "Gold Floral Frock",
+              "image": "products/crepe-d02-p03.jpg",
+              "width": 1206,
+              "height": 1304
+            },
+            {
+              "id": "crepe-d02-p04",
+              "name": "Sage Check Frock",
+              "image": "products/crepe-d02-p04.jpg",
+              "width": 1212,
+              "height": 1297
+            }
+          ]
+        },
+        {
+          "id": "crepe-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "crepe-d03-p01",
+              "name": "Black Concentric Frock",
+              "image": "products/crepe-d03-p01.jpg",
+              "width": 1212,
+              "height": 1297
+            },
+            {
+              "id": "crepe-d03-p02",
+              "name": "Black Swirl Frock",
+              "image": "products/crepe-d03-p02.jpg",
+              "width": 1213,
+              "height": 1296
+            },
+            {
+              "id": "crepe-d03-p03",
+              "name": "Gold Floral Frock",
+              "image": "products/crepe-d03-p03.jpg",
+              "width": 1213,
+              "height": 1296
+            },
+            {
+              "id": "crepe-d03-p04",
+              "name": "Navy Floral Frock",
+              "image": "products/crepe-d03-p04.jpg",
+              "width": 1213,
+              "height": 1296
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

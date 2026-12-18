@@ -1,0 +1,688 @@
+[
+  {
+    "collection": "SR FIORA",
+    "name": "Rosalind Floral",
+    "description": "A twirl-ready styles in hand-blocked rose cotton silk with a fitted bodice and a gently flared skirt.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "tags": [
+      "floral",
+      "party",
+      "fabric:mat-rose-floral",
+      "look:neck=sweetheart",
+      "look:hand=cap",
+      "look:sleeve=puff",
+      "look:bottom=flared"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 1
+  },
+  {
+    "collection": "SR FIORA",
+    "name": "Aurelia Tiered",
+    "description": "Gathered tiers in rich emerald brocade with gold zari motifs — made for festive evenings.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Emerald"
+    ],
+    "tags": [
+      "festive",
+      "tiered",
+      "fabric:mat-emerald-brocade",
+      "look:neck=round",
+      "look:hand=short",
+      "look:sleeve=puff",
+      "look:bottom=tiered"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 2
+  },
+  {
+    "collection": "SR FIORA",
+    "name": "Seraphina Velvet",
+    "description": "Plush wine velvet with a square neckline and full sleeves. Warm, regal and impossible to miss.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Wine"
+    ],
+    "tags": [
+      "velvet",
+      "winter",
+      "fabric:mat-wine-velvet",
+      "look:neck=square",
+      "look:hand=full",
+      "look:sleeve=bishop",
+      "look:bottom=aline"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 3
+  },
+  {
+    "collection": "SR FIORA",
+    "name": "Celestine Georgette",
+    "description": "Fluid midnight georgette with a boat neck and a high-low hem that moves beautifully.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Midnight"
+    ],
+    "tags": [
+      "georgette",
+      "evening",
+      "fabric:mat-midnight-georgette",
+      "look:neck=boat",
+      "look:hand=elbow",
+      "look:sleeve=plain",
+      "look:bottom=highlow"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 4
+  },
+  {
+    "collection": "SR FIORA",
+    "name": "Primrose Polka",
+    "description": "Playful coral polka dots on soft cotton with flutter sleeves.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Coral"
+    ],
+    "tags": [
+      "polka",
+      "casual",
+      "fabric:mat-coral-polka",
+      "look:neck=round",
+      "look:hand=cap",
+      "look:sleeve=flutter",
+      "look:bottom=aline"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 5
+  },
+  {
+    "collection": "SR FIORA",
+    "name": "Lumi Chanderi",
+    "description": "Featherlight ivory chanderi with a delicate sheen and a graceful flare.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "tags": [
+      "chanderi",
+      "festive",
+      "fabric:mat-ivory-chanderi",
+      "look:neck=v",
+      "look:hand=three-quarter",
+      "look:sleeve=plain",
+      "look:bottom=flared"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 6
+  },
+  {
+    "collection": "SR AVELLE",
+    "name": "Sage Gingham",
+    "description": "Fresh sage gingham cotton. A styles with a matching top and skirt. Includes your chosen material, standard customization and standard sizes XS–XXXL.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Sage"
+    ],
+    "tags": [
+      "gingham",
+      "everyday",
+      "fabric:mat-sage-gingham",
+      "look:neck=square",
+      "look:hand=short",
+      "look:sleeve=puff",
+      "look:bottom=aline"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 10
+  },
+  {
+    "collection": "SR AVELLE",
+    "name": "Indigo Ikat",
+    "description": "Hand-woven look ikat in indigo and cream. A styles with a matching top and skirt. Includes your chosen material, standard customization and standard sizes XS–XXXL.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Indigo"
+    ],
+    "tags": [
+      "ikat",
+      "festive",
+      "fabric:mat-indigo-ikat",
+      "look:neck=boat",
+      "look:hand=elbow",
+      "look:sleeve=plain",
+      "look:bottom=flared"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 11
+  },
+  {
+    "collection": "SR AVELLE",
+    "name": "Blush Stripe",
+    "description": "Breathable blush linen stripe. A styles with a matching top and skirt. Includes your chosen material, standard customization and standard sizes XS–XXXL.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Blush"
+    ],
+    "tags": [
+      "stripe",
+      "summer",
+      "fabric:mat-blush-stripe",
+      "look:neck=v",
+      "look:hand=cap",
+      "look:sleeve=flutter",
+      "look:bottom=aline"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 12
+  },
+  {
+    "collection": "SR AVELLE",
+    "name": "Mustard Bandhani",
+    "description": "Traditional bandhani dots in warm mustard. A styles with a matching top and skirt. Includes your chosen material, standard customization and standard sizes XS–XXXL.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Mustard"
+    ],
+    "tags": [
+      "bandhani",
+      "festive",
+      "fabric:mat-mustard-bandhani",
+      "look:neck=round",
+      "look:hand=three-quarter",
+      "look:sleeve=bell",
+      "look:bottom=tiered"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 13
+  },
+  {
+    "collection": "SR AVELLE",
+    "name": "Teal Paisley",
+    "description": "Smooth rayon with a warm paisley print. A styles with a matching top and skirt. Includes your chosen material, standard customization and standard sizes XS–XXXL.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "tags": [
+      "paisley",
+      "party",
+      "fabric:mat-teal-paisley",
+      "look:neck=sweetheart",
+      "look:hand=short",
+      "look:sleeve=puff",
+      "look:bottom=highlow"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 14
+  },
+  {
+    "collection": "SR AVELLE",
+    "name": "Charcoal Crepe",
+    "description": "Structured matte crepe in charcoal. A styles with a matching top and skirt. Includes your chosen material, standard customization and standard sizes XS–XXXL.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Charcoal"
+    ],
+    "tags": [
+      "crepe",
+      "work",
+      "fabric:mat-charcoal-crepe",
+      "look:neck=mandarin",
+      "look:hand=full",
+      "look:sleeve=plain",
+      "look:bottom=straight"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 15
+  },
+  {
+    "collection": "SR ZIVELLE",
+    "name": "Kiran Bandhani",
+    "description": "A crisp styles in mustard bandhani with side slits.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Mustard"
+    ],
+    "tags": [
+      "bandhani",
+      "festive",
+      "fabric:mat-mustard-bandhani",
+      "look:neck=mandarin",
+      "look:hand=three-quarter",
+      "look:sleeve=plain",
+      "look:bottom=slit"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 20
+  },
+  {
+    "collection": "SR ZIVELLE",
+    "name": "Meher Floral",
+    "description": "Rose-printed cotton silk styles with a V neck and an easy A-line fall.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "tags": [
+      "floral",
+      "day",
+      "fabric:mat-rose-floral",
+      "look:neck=v",
+      "look:hand=elbow",
+      "look:sleeve=plain",
+      "look:bottom=aline"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 21
+  },
+  {
+    "collection": "SR ZIVELLE",
+    "name": "Noor Ikat",
+    "description": "Contemporary indigo ikat with bell sleeves.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Indigo"
+    ],
+    "tags": [
+      "ikat",
+      "day",
+      "fabric:mat-indigo-ikat",
+      "look:neck=boat",
+      "look:hand=three-quarter",
+      "look:sleeve=bell",
+      "look:bottom=straight"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 22
+  },
+  {
+    "collection": "SR ZIVELLE",
+    "name": "Tara Stripe",
+    "description": "Light blush stripe linen styles, perfect for work and weekends.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Blush"
+    ],
+    "tags": [
+      "stripe",
+      "work",
+      "fabric:mat-blush-stripe",
+      "look:neck=round",
+      "look:hand=short",
+      "look:sleeve=plain",
+      "look:bottom=slit"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 23
+  },
+  {
+    "collection": "SR ZIVELLE",
+    "name": "Zoya Brocade",
+    "description": "Emerald brocade styles with gold zari for evenings out.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Emerald"
+    ],
+    "tags": [
+      "brocade",
+      "evening",
+      "fabric:mat-emerald-brocade",
+      "look:neck=square",
+      "look:hand=full",
+      "look:sleeve=bishop",
+      "look:bottom=aline"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 24
+  },
+  {
+    "collection": "SR ZIVELLE",
+    "name": "Anaya Paisley",
+    "description": "Teal paisley rayon with a mandarin collar.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "tags": [
+      "paisley",
+      "day",
+      "fabric:mat-teal-paisley",
+      "look:neck=mandarin",
+      "look:hand=elbow",
+      "look:sleeve=plain",
+      "look:bottom=straight"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 25
+  },
+  {
+    "collection": "MOTHER & DAUGHTER",
+    "name": "Rose Garden Twinning Set",
+    "description": "Priced as a twinning set for mother and daughter. Matching rose-floral styles for both of you.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "tags": [
+      "twinning",
+      "floral",
+      "celebration",
+      "fabric:mat-rose-floral",
+      "look:neck=sweetheart",
+      "look:hand=cap",
+      "look:sleeve=puff",
+      "look:bottom=flared"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 30
+  },
+  {
+    "collection": "MOTHER & DAUGHTER",
+    "name": "Emerald Festive Twinning Set",
+    "description": "Priced as a twinning set for mother and daughter. Banarasi brocade in emerald with zari detail.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Emerald"
+    ],
+    "tags": [
+      "twinning",
+      "brocade",
+      "festive",
+      "fabric:mat-emerald-brocade",
+      "look:neck=round",
+      "look:hand=short",
+      "look:sleeve=puff",
+      "look:bottom=tiered"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 31
+  },
+  {
+    "collection": "MOTHER & DAUGHTER",
+    "name": "Ivory Chanderi Twinning Set",
+    "description": "Priced as a twinning set for mother and daughter. Soft ivory chanderi, ideal for pujas and weddings.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "tags": [
+      "twinning",
+      "chanderi",
+      "wedding",
+      "fabric:mat-ivory-chanderi",
+      "look:neck=v",
+      "look:hand=three-quarter",
+      "look:sleeve=plain",
+      "look:bottom=flared"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 32
+  },
+  {
+    "collection": "MOTHER & DAUGHTER",
+    "name": "Coral Polka Twinning Set",
+    "description": "Priced as a twinning set for mother and daughter. Playful coral polka cotton for everyday twinning.",
+    "price": 1299,
+    "images": [],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "colors": [
+      "Coral"
+    ],
+    "tags": [
+      "twinning",
+      "polka",
+      "casual",
+      "fabric:mat-coral-polka",
+      "look:neck=round",
+      "look:hand=cap",
+      "look:sleeve=flutter",
+      "look:bottom=aline"
+    ],
+    "is_customizable": true,
+    "is_active": true,
+    "sort_order": 33
+  }
+]

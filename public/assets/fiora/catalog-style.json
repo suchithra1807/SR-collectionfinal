@@ -1,0 +1,226 @@
+{
+  "collection": "SR STYLE",
+  "materials": [
+    {
+      "id": "viscose",
+      "label": "Viscose",
+      "designs": [
+        {
+          "id": "style-viscose-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "style-viscose-d01-p01",
+              "name": "Blue Floral Bow Top",
+              "image": "products/style-viscose-d01-p01.jpg"
+            },
+            {
+              "id": "style-viscose-d01-p02",
+              "name": "Yellow Floral Bow Top",
+              "image": "products/style-viscose-d01-p02.jpg"
+            },
+            {
+              "id": "style-viscose-d01-p03",
+              "name": "Brown Floral Bow Top",
+              "image": "products/style-viscose-d01-p03.jpg"
+            },
+            {
+              "id": "style-viscose-d01-p04",
+              "name": "Blue Dotted Bow Top",
+              "image": "products/style-viscose-d01-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "style-viscose-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "style-viscose-d02-p01",
+              "name": "Grey Floral Shirt Top",
+              "image": "products/style-viscose-d02-p01.jpg"
+            },
+            {
+              "id": "style-viscose-d02-p02",
+              "name": "Yellow Floral Shirt Top",
+              "image": "products/style-viscose-d02-p02.jpg"
+            },
+            {
+              "id": "style-viscose-d02-p03",
+              "name": "Magenta Satin Shirt Top",
+              "image": "products/style-viscose-d02-p03.jpg"
+            },
+            {
+              "id": "style-viscose-d02-p04",
+              "name": "Light Blue Floral Shirt Top",
+              "image": "products/style-viscose-d02-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "style-viscose-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "style-viscose-d03-p01",
+              "name": "Dark Floral Puff Top",
+              "image": "products/style-viscose-d03-p01.jpg"
+            },
+            {
+              "id": "style-viscose-d03-p02",
+              "name": "Yellow Floral Puff Top",
+              "image": "products/style-viscose-d03-p02.jpg"
+            },
+            {
+              "id": "style-viscose-d03-p03",
+              "name": "Pink Floral Puff Top",
+              "image": "products/style-viscose-d03-p03.jpg"
+            },
+            {
+              "id": "style-viscose-d03-p04",
+              "name": "Light Blue Floral Puff Top",
+              "image": "products/style-viscose-d03-p04.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satin",
+      "label": "Satin",
+      "designs": [
+        {
+          "id": "style-satin-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "style-satin-d01-p01",
+              "name": "Pink Floral Ruffle Top",
+              "image": "products/style-satin-d01-p01.jpg"
+            },
+            {
+              "id": "style-satin-d01-p02",
+              "name": "Black Textured Ruffle Top",
+              "image": "products/style-satin-d01-p02.jpg"
+            },
+            {
+              "id": "style-satin-d01-p03",
+              "name": "Magenta Satin Ruffle Top",
+              "image": "products/style-satin-d01-p03.jpg"
+            },
+            {
+              "id": "style-satin-d01-p04",
+              "name": "Grey Print Ruffle Top",
+              "image": "products/style-satin-d01-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "style-satin-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "style-satin-d02-p01",
+              "name": "Black Textured Sweetheart Top",
+              "image": "products/style-satin-d02-p01.jpg"
+            },
+            {
+              "id": "style-satin-d02-p02",
+              "name": "Pink Floral Sweetheart Top",
+              "image": "products/style-satin-d02-p02.jpg"
+            },
+            {
+              "id": "style-satin-d02-p03",
+              "name": "Black Bow Sweetheart Top",
+              "image": "products/style-satin-d02-p03.jpg"
+            },
+            {
+              "id": "style-satin-d02-p04",
+              "name": "Magenta Satin Sweetheart Top",
+              "image": "products/style-satin-d02-p04.jpg"
+            }
+          ]
+        },
+        {
+          "id": "style-satin-d03",
+          "name": "Design 03",
+          "products": [
+            {
+              "id": "style-satin-d03-p01",
+              "name": "Black Textured Halter Top",
+              "image": "products/style-satin-d03-p01.jpg"
+            },
+            {
+              "id": "style-satin-d03-p02",
+              "name": "Floral Halter Top",
+              "image": "products/style-satin-d03-p02.jpg"
+            },
+            {
+              "id": "style-satin-d03-p03",
+              "name": "Black Print Halter Top",
+              "image": "products/style-satin-d03-p03.jpg"
+            },
+            {
+              "id": "style-satin-d03-p04",
+              "name": "Satin Halter Top",
+              "image": "products/style-satin-d03-p04.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crepe",
+      "label": "Crepe",
+      "designs": [
+        {
+          "id": "style-crepe-d01",
+          "name": "Design 01",
+          "products": [
+            {
+              "id": "style-crepe-d01-p01",
+              "name": "Pink Bow Stripe Top",
+              "image": "products/style-crepe-d01-p01.jpg"
+            },
+            {
+              "id": "style-crepe-d01-p02",
+              "name": "Navy Floral Top",
+              "image": "products/style-crepe-d01-p02.jpg"
+            },
+            {
+              "id": "style-crepe-d01-p03",
+              "name": "Pink Bow Print Top",
+              "image": "products/style-crepe-d01-p03.jpg"
+            }
+          ]
+        },
+        {
+          "id": "style-crepe-d02",
+          "name": "Design 02",
+          "products": [
+            {
+              "id": "style-crepe-d02-p01",
+              "name": "Navy Floral One-Shoulder Top",
+              "image": "products/style-crepe-d02-p01.jpg"
+            },
+            {
+              "id": "style-crepe-d02-p02",
+              "name": "Navy Daisy One-Shoulder Top",
+              "image": "products/style-crepe-d02-p02.jpg"
+            },
+            {
+              "id": "style-crepe-d02-p03",
+              "name": "Pink Bow One-Shoulder Top",
+              "image": "products/style-crepe-d02-p03.jpg"
+            },
+            {
+              "id": "style-crepe-d02-p04",
+              "name": "Pink Floral One-Shoulder Top",
+              "image": "products/style-crepe-d02-p04.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
